@@ -13,7 +13,7 @@ Please read [Contributing to the Project](https://github.com/FujiNetWIFI/fujinet
 * [[Development Env for Apps]]
 * [[FujiNet-Development-Guidelines]]
 
-# Funtional Areas
+# Functional Areas
 
 * [[Using App Keys]]
 * [[XML Parser]]
@@ -53,7 +53,7 @@ The central Lobby server for the Fujinet Game System
   * [[Git History Examples]]
   * [["upstream.sh" Script To Rebase Changes]]
 
-## Devlopment By Platform
+## Development By Platform
 * [[Development Atari]]
 * [[Development Apple II]]
 * [[Development Apple Mac 68k]]
